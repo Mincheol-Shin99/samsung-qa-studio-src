@@ -1,0 +1,22 @@
+{
+  "name": "Samsung QA Studio",
+  "short_name": "SSQ Studio",
+  "start_url": "http://127.0.0.1:8899/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "icons": [
+    {
+      "src": "/static/ssq_icon.png?v=2",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16 32x32 48x48 64x64 128x128 256x256",
+      "type": "image/x-icon"
+    }
+  ]
+}

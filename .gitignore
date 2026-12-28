@@ -1,0 +1,25 @@
+# Runtime & Build outputs
+bundle/
+dist/
+build/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.blockmap
+*.bak
+
+# Local data, logs & reports
+reports/
+captures/
+alcapture_inbox/
+history.json
+scenarios.json
+all_assignee_rows.json
+*.log
+
+# Secrets & credentials
+supabase_config.json
+.env
+.env.*

@@ -1,0 +1,58 @@
+{
+  "name": "samsung-qa-studio",
+  "version": "1.0.7",
+  "description": "Samsung Dotcom QA Unified Automation Studio (All-in-One Desktop App)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win nsis"
+  },
+  "author": "Samsung QA Team",
+  "license": "ISC",
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.samsung.qastudio",
+    "productName": "Samsung QA Studio",
+    "compression": "normal",
+    "directories": {
+      "output": "dist"
+    },
+    "extraResources": [
+      {
+        "from": "bundle",
+        "to": "bundle",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Mincheol-Shin99",
+        "repo": "samsung-qa-studio"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "artifactName": "Samsung-QA-Studio-Setup-${version}.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Samsung QA Studio"
+    }
+  }
+}
